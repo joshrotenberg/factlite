@@ -63,6 +63,7 @@ Current state (format 4): see [status](docs/status.md) for what is implemented a
 - [CLI](docs/cli.md): commands, output/exit contracts, and a runnable Ada/task example.
 - [Rust guide](docs/rust.md): an executable application workflow and API choices.
 - [Handoff](docs/handoff.md): clone, verify and resume work.
+- [Agent plugin trial](docs/trials/2026-12-21-agent-plugin.md): an experimental Claude Code [plugin](plugin/README.md) and how a cold agent fared with it.
 
 Recommended v1 decisions in the design are the working contract; departures
 require a recorded reason and corresponding test changes, recorded in

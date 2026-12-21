@@ -1003,6 +1003,16 @@ current.
 - **Validation:** `reviews/0060-mcp-argument-messages.md` (self-review).
 - **What's next:** unchanged.
 
+## Agent plugin trial (exploration): done
+
+- **Done:** an experimental Claude Code plugin in `plugin/` (`factlite-mcp`
+  with one writable store, plus a skill) and a cold-agent trial of it,
+  reported in `trials/2026-12-21-agent-plugin.md`. No library or server code
+  changed.
+- **Validation:** `reviews/0061-agent-plugin-trial.md` (self-review).
+- **What's next:** a live Claude Code check, then slimming the MCP output and
+  tool schema (the trial's findings 1 to 4 and 6). Neither is authorized yet.
+
 ## Environment notes
 
 The local toolchain lives outside Git in `/workspace/.factlite-tools`. For this
