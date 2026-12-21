@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "factlite": {
+      "command": "${CLAUDE_PLUGIN_ROOT}/bin/factlite-mcp-project",
+      "args": []
+    }
+  }
+}

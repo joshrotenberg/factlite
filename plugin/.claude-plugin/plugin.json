@@ -1,0 +1,10 @@
+{
+  "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
+  "name": "factlite",
+  "version": "0.1.0",
+  "description": "A durable, typed fact store for the current project: record decisions, notes and facts with full history, and query them, through factlite-mcp.",
+  "author": {
+    "name": "Josh Rotenberg"
+  },
+  "license": "MIT OR Apache-2.0"
+}

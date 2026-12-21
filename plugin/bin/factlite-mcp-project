@@ -1,0 +1,13 @@
+#!/usr/bin/env sh
+# Starts factlite-mcp with one writable store named "project".
+#
+# The store is FACTLITE_STORE if set, else .factlite/project.sqlite under the
+# directory the host starts the server in (the project directory for Claude
+# Code). factlite-mcp must be on PATH, or FACTLITE_MCP must name it:
+#   cargo install --locked --path crates/factlite-rpc
+set -eu
+store="${FACTLITE_STORE:-$PWD/.factlite/project.sqlite}"
+mkdir -p "$(dirname -- "$store")"
+exec "${FACTLITE_MCP:-factlite-mcp}" --create \
+  --writable-store "project=$store" \
+  --metadata "agent=${FACTLITE_AGENT:-claude-code}"
